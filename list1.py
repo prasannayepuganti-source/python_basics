@@ -1,0 +1,20 @@
+num_list = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+print(num_list)
+num_list.append(89)
+num_list = [1,2,3,4,5,6,7,2,8,9,2,10]
+print(num_list)
+print(num_list.count(4))
+print(num_list.index(8))
+print(num_list.insert(0,89))
+print( num_list)
+num_list = [89,1,2,3,4,5,6,7,2,8,9,2]
+num_list.pop(1)
+print (num_list)
+num_list.remove(9)
+print (num_list)
+num_list.reverse()
+print (num_list)
+num_list.sort()
+print (num_list)
+num_list.extend(num_list)
+print (num_list)

@@ -1,0 +1,18 @@
+a=30
+b=30
+print (a+b)
+print (a*b)
+print (a-b)
+print (b/a)
+print (b%a)
+print (a**b)
+print (12//5)
+print (12.0//5.0)
+print (-19//5)
+print (-20.0//3)
+print (a==b)
+print (a!=b)
+print (a>b)
+print (a<b)
+print (a>=b)
+print (a<=b)
